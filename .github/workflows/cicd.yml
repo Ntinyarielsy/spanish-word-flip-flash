@@ -55,7 +55,7 @@ jobs:
         with:
           node-version: 22
       - name: Install dependecies
-        run: npm cli
+        run: npm ci
       - name: Install playwright Browsers
         run: npx playwright install --with-deps
       - name: Run Playwright tests
